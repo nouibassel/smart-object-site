@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMART OBJECT — إدارة البيع والشراء والديون من الهاتف</title>
+<meta name="description" content="SMART OBJECT: تطبيق Android للموزعين: البيع بالصور، الجملة والتجزئة، الديون، الفواتير والطباعة الحرارية، ويعمل دون إنترنت.">
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<div class="lang"><a href="privacy.html">سياسة الخصوصية</a> · <a href="#fr">Français</a></div>
+<div class="logo">📦</div>
+<h1>SMART OBJECT</h1>
+<p class="muted">إدارة البيع والشراء والديون من الهاتف، للموزعين والمحلات.</p>
+<div class="card">
+<ul>
+<li>البيع بالصور، بالكرتون والقطعة، بسعر الجملة أو التجزئة.</li>
+<li>الديون بتاريخ الاستحقاق، الدفعات، كشف الحساب، والتذكير عبر واتساب.</li>
+<li>الشراء من الموردين، المخزون، الصلاحية، المصاريف والتقارير.</li>
+<li>فواتير PDF وطباعة حرارية بكل المقاسات.</li>
+<li>يعمل دون إنترنت؛ مزامنة اختيارية مع Google Drive بين هواتفك.</li>
+<li>العربية والفرنسية والإنجليزية.</li>
+</ul>
+</div>
+<div class="card" style="text-align:center">
+<a class="btn" id="dl" href="SmartObject.apk" download>⬇️ تحميل التطبيق (Android)</a>
+<p style="margin:10px 0"><a class="btn" id="dlpc" href="SmartObject-Setup.exe" download style="background:#3B82F6;color:#fff">💻 برنامج الحاسوب (Windows)</a></p>
+<p><a href="SmartObject-Guide.pdf">📘 دليل الاستعمال (PDF)</a></p>
+<p class="muted" id="ver">آخر نسخة</p>
+<p class="muted" style="font-size:14px">بعد التحميل: اضغط الملف ← إذا طُلب الإذن: الإعدادات ← السماح من هذا المصدر ← تثبيت.<br>
+التحديثات تُثبَّت فوق النسخة القديمة، وتبقى بياناتك وتفعيلك.<br>برنامج الحاسوب: شغّل الملف، وإذا ظهر «Windows protected your PC» اضغط More info ← Run anyway.</p>
+</div>
+<script>
+fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{
+  document.getElementById('ver').textContent='الهاتف '+v.version+' ('+v.sizeMB+' MB)'+(v.desktopVersionCode?' · الحاسوب '+v.desktopVersion+' ('+v.desktopSizeMB+' MB)':'')+' · '+v.date+(v.notes?' · '+v.notes:'');
+  if(!v.desktopVersionCode) document.getElementById('dlpc').parentNode.style.display='none';
+}).catch(()=>{});
+</script>
+<h2>التفعيل والدعم</h2>
+<div class="card">
+<p>المبرمج: <b>نوي علاء الدين</b></p>
+<p>الهاتف وواتساب: <a href="https://wa.me/213669036914" dir="ltr">0669036914</a></p>
+<p>البريد: <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a></p>
+</div>
+<section id="fr" dir="ltr">
+<h2>SMART OBJECT (Français)</h2>
+<p><a href="SmartObject.apk" download>⬇️ Télécharger l'application (Android)</a></p>
+<p>Application Android de gestion des ventes, achats et dettes pour distributeurs et commerces : vente avec photos (carton ou pièce, gros ou détail), crédit avec échéances, factures PDF et impression thermique, fonctionnement hors ligne et synchronisation facultative via Google Drive.</p>
+<p>Contact : Noui Alaa Eddine — 0669036914 — nouialaaeldin@gmail.com</p>
+</section>
+<footer>© SMART OBJECT · <a href="privacy.html">سياسة الخصوصية / Privacy policy</a></footer>
+</main></body></html>
