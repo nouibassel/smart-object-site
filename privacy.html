@@ -1,46 +1,183 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>سياسة الخصوصية — SMART OBJECT</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<div class="lang"><a href="index.html">الرئيسية</a> · <a href="#en">English</a></div>
-<h1>سياسة الخصوصية</h1>
-<p class="muted">تطبيق SMART OBJECT · آخر تحديث: 30 نوفمبر 2026</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — SMART OBJECT</title>
+<meta name="description" content="سياسة خصوصية تطبيق SMART OBJECT: بياناتك تُحفظ على هاتفك فقط، والمزامنة عبر Wi‑Fi المحلي، وGoogle Drive اختياري. Privacy policy (Arabic / English).">
+<meta name="theme-color" content="#001430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2319B8A5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' text-anchor='middle' fill='%23001430'%3ESO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mk">SO</span><span><b>SMART OBJECT</b><small>نظام نقاط بيع ذكي</small></span></a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#download" class="nav-cta">تحميل التطبيق</a>
+    </nav>
+  </div>
+</header>
 
-<h2>البيانات التي يحفظها التطبيق</h2>
-<p>يحفظ التطبيق بيانات نشاطك التي تدخلها أنت (المنتجات وصورها، الزبائن والموردين، الفواتير، الدفعات، المصاريف) <b>داخل هاتفك فقط</b>. لا نملك خوادم، ولا نجمع هذه البيانات ولا نطّلع عليها.</p>
+<main class="doc">
+  <h1>سياسة الخصوصية</h1>
+  <p class="date">تطبيق SMART OBJECT (أندرويد) · آخر تحديث: 26 ديسمبر 2026 · <a href="#en">English version below</a></p>
 
-<h2>Google Drive (اختياري)</h2>
-<p>إذا ربطت حساب Google، يستعمل التطبيق صلاحية <code>drive.appdata</code> فقط: مجلد خفي خاص بالتطبيق داخل Google Drive الخاص بك، لحفظ نسخة من بياناتك ومزامنتها بين هواتفك المرتبطة بنفس الحساب.</p>
-<ul>
-<li>لا يستطيع التطبيق رؤية أو قراءة أو تعديل أي ملف آخر في Drive الخاص بك.</li>
-<li>البيانات تنتقل مباشرة بين هاتفك وحسابك في Google، ولا تمر عبر أي خادم لنا.</li>
-<li>لا تُستعمل للإعلانات، ولا تُباع، ولا تُشارك مع أي طرف.</li>
-<li>يمكنك فصل الحساب في أي وقت من «المزامنة والنسخ الاحتياطي»، وحذف بيانات التطبيق من إعدادات Google Drive ← إدارة التطبيقات.</li>
-</ul>
-<p>استعمال التطبيق للمعلومات المستلمة من واجهات Google يلتزم <a href="https://developers.google.com/terms/api-services-user-data-policy">بسياسة بيانات مستخدمي خدمات Google API</a>، بما في ذلك متطلبات الاستعمال المحدود.</p>
+  <div class="box">
+    <p><b>باختصار:</b> بياناتك التجارية (منتجات، زبائن، فواتير، دفعات، مصاريف…) تُحفظ <b>على هاتفك فقط</b>. نحن لا نملك خوادم، ولا نجمع بياناتك، ولا نبيعها، ولا نعرض إعلانات. المزامنة بين الهاتفين تجري داخل شبكتك المحلية، وGoogle Drive اختياري ومباشر بين هاتفك وحسابك.</p>
+  </div>
 
-<h2>صلاحيات الهاتف</h2>
-<ul>
-<li><b>الكاميرا:</b> لمسح الباركود وتصوير المنتجات والوصولات.</li>
-<li><b>الموقع:</b> فقط عندما تضغط «حفظ موقع الزبون».</li>
-<li><b>البصمة:</b> لقفل التطبيق؛ تتم داخل الهاتف ولا نحصل عليها.</li>
-</ul>
+  <h2>1. البيانات التي يحفظها التطبيق</h2>
+  <p>يحفظ التطبيق البيانات التي تُدخلها أنت أو تُنشئها عبر استعمالك (المنتجات وصورها، الزبائن والموردين وعناوينهم وأرقام هواتفهم ومواقعهم إن حفظتها، الفواتير والطلبيات والمرتجعات، الدفعات والديون، المصاريف ووصولاتها، إعدادات النشاط، أسماء الحسابات المحلية ورموزها سرًا) <b>داخل ذاكرة الهاتف</b> باستعمال قاعدة بيانات SQLite محلية. لا تُرسل هذه البيانات تلقائيًا إلى المبرمج ولا إلى أي طرف ثالث.</p>
 
-<h2>التفعيل</h2>
-<p>يعرض التطبيق «رقم الجهاز»، وهو رمز مشتق من معرّف الهاتف، ترسله أنت للمبرمج لتفعيل اشتراكك. لا يُرسل التطبيق أي معلومة تلقائيًا.</p>
+  <h2>2. المزامنة عبر Wi‑Fi المحلي (الهاتف المضيف والهاتف التابع)</h2>
+  <ul>
+    <li>تُتيح المزامنة ربط هاتفك بهاتف آخر (أو أكثر) على <b>نفس شبكة Wi‑Fi المحلية</b> عبر راوتر مشترك، دون إنترنت.</li>
+    <li>ينشئ الهاتف المضيف خادمًا محليًا على منفذ <code>47800</code> داخل شبكتك الخاصة فقط، ويتصل به الهاتف التابع بعد الربط برمز <b>QR</b> أو رمز من 6 أرقام.</li>
+    <li>لا تمرّ البيانات عبر أي خادم لنا ولا عبر الإنترنت؛ تنتقل مباشرة بين أجهزتك على الشبكة المحلية. ننصح باستعمال شبكة Wi‑Fi محمية بكلمة سر وعدم مشاركة رمز الربط مع أشخاص غير موثوقين.</li>
+    <li>تحتفظ كل نسخة من التطبيق ببياناتها محليًا، ويعمل كل هاتف عاديًا عند انقطاع الاتصال، ثم تُدمج التغييرات تلقائيًا عند العودة.</li>
+  </ul>
 
-<h2>التواصل</h2>
-<p>نوي علاء الدين — <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a> — 0669036914</p>
+  <h2>3. Google Drive (اختياري)</h2>
+  <p>إذا اخترت ربط حساب Google من «المزامنة والنسخ الاحتياطي»، يستعمل التطبيق صلاحية <code>drive.appdata</code> فقط: مجلد خاص ومخفي بالتطبيق داخل Google Drive الخاص بك، لحفظ نسخة من بياناتك ومزامنتها بين هواتفك المرتبطة بنفس الحساب.</p>
+  <ul>
+    <li>لا يستطيع التطبيق رؤية أو قراءة أو تعديل أي ملف آخر في Drive الخاص بك.</li>
+    <li>البيانات تنتقل مباشرة بين هاتفك وحسابك في Google، ولا تمرّ عبر أي خادم لنا.</li>
+    <li>لا تُستعمل للإعلانات، ولا تُباع، ولا تُشارك مع أي طرف.</li>
+    <li>يمكنك فصل الحساب في أي وقت من «المزامنة والنسخ الاحتياطي»، وحذف بيانات التطبيق من إعدادات Google Drive (إدارة التطبيقات)، أو من إعدادات حساب Google.</li>
+  </ul>
+  <p>استعمال التطبيق للمعلومات المستلمة من واجهات Google يلتزم <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener" target="_blank">بسياسة بيانات مستخدمي خدمات Google API</a>، بما في ذلك متطلبات الاستعمال المحدود (Limited Use).</p>
 
-<section id="en" dir="ltr">
-<h2>Privacy policy (English)</h2>
-<p>SMART OBJECT stores the business data you enter (products and photos, customers, suppliers, invoices, payments, expenses) <b>only on your phone</b>. We operate no servers and do not collect or access this data.</p>
-<p><b>Google Drive (optional).</b> If you connect a Google account, the app uses only the <code>drive.appdata</code> scope: a hidden, app-specific folder in your own Google Drive, used to back up your data and sync it between your phones signed in to the same account. The app cannot see or modify any other file in your Drive. Data travels directly between your phone and your Google account, is never sent to our servers, is not used for advertising, and is not sold or shared. You can disconnect at any time in the app, and remove the app's data from Google Drive settings → Manage apps.</p>
-<p>SMART OBJECT's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p><b>Phone permissions:</b> camera (barcodes, product and receipt photos), location (only when you tap "save customer location"), biometrics (app lock, handled on the device).</p>
-<p><b>Activation:</b> the app shows a device ID derived from the phone's identifier, which you send to the developer yourself to activate your subscription. Nothing is sent automatically.</p>
-<p><b>Contact:</b> Noui Alaa Eddine — nouialaaeldin@gmail.com</p>
-</section>
-<footer>© SMART OBJECT · <a href="index.html">الرئيسية / Home</a></footer>
-</main></body></html>
+  <h2>4. صلاحيات الهاتف</h2>
+  <ul>
+    <li><b>الكاميرا:</b> لمسح الباركود ورمز QR، وتصوير صور المنتجات ووصولات المصاريف بطلب منك.</li>
+    <li><b>الموقع:</b> فقط عندما تضغط «حفظ موقعي الحالي» في بطاقة الزبون أو «الطريق» إلى الزبون. لا يُتتبَّع موقعك في الخلفية ولا يُرسل لأي جهة.</li>
+    <li><b>الصور والملفات:</b> لاختيار صور المنتجات والشعار، وحفظ النسخ الاحتياطية وملفات Excel وتصديرها عبر منتقي الملفات الرسمي في أندرويد.</li>
+    <li><b>البصمة / القفل الحيوي:</b> لقفل التطبيق؛ تتم داخل الهاتف ولا نحصل على أي بصمة.</li>
+    <li><b>الشبكة وحالة Wi‑Fi:</b> لاكتشاف الشبكة المحلية والمزامنة، والاتصال بالإنترنت عند استعمال Google Drive أو فحص التحديثات.</li>
+    <li>لا يستعمل التطبيق الميكروفون ولا جهات الاتصال ولا الرسائل ولا الموقع في الخلفية.</li>
+  </ul>
+
+  <h2>5. النسخ الاحتياطي والمشاركة</h2>
+  <ul>
+    <li><b>نسخة داخل الهاتف:</b> يحتفظ التطبيق بآخر 7 نسخ تلقائية داخل مساحة التطبيق لاستعادتها عند الحاجة.</li>
+    <li><b>مجلد التنزيلات:</b> عند الضغط على «حفظ في التنزيلات» تُحفظ نسخة كاملة في مجلد <code>SMART OBJECT</code> داخل التنزيلات، وتبقى تحت سيطرتك الكاملة.</li>
+    <li><b>المشاركة:</b> إذا اخترت مشاركة نسخة أو فاتورة أو كشف حساب (واتساب، بريد، Drive…)، يفتح التطبيق نافذة المشاركة في النظام لتختار أنت التطبيق المستلم؛ نحن لا نستلم شيئًا من ذلك.</li>
+  </ul>
+
+  <h2>6. التفعيل والتواصل والدعم</h2>
+  <p>يعرض التطبيق «رقم الجهاز»، وهو رمز مشتق من معرّف الهاتف، لترسله أنت للمبرمج عند طلب التفعيل أو التجديد. ترسل التطبيق بنفسك عبر واتساب أو البريد بضغطة منك، ولا يُرسل تلقائيًا. تُحفظ حالة التجربة والتفعيل داخل الهاتف. عند التواصل معنا نحتفظ برسائلك وبيانات الاتصال التي تشاركها (مثل رقم الهاتف) للرد على طلبك وتسيير التفعيل فقط.</p>
+
+  <h2>7. فحص التحديثات والروابط الخارجية</h2>
+  <p>يفحص التطبيق عند التشغيل ملف <code>version.json</code> المنشور على موقعنا لمعرفة إن كان هناك إصدار أحدث (طلب عادي لا يتضمن بياناتك التجارية). عند وجود تحديث يفتح التطبيق رابط تحميل النسخة الجديدة في المتصفح. كما قد يفتح روابط خارجية بطلب منك فقط (واتساب، اتصال، خرائط Google، موقعنا، دليل الاستعمال).</p>
+
+  <h2>8. الإعلانات والتحليلات والأطفال</h2>
+  <p>لا يحتوي التطبيق على إعلانات، ولا أدوات تتبّع أو تحليلات، ولا يبيع أو يشارك البيانات. التطبيق موجّه للأنشطة التجارية ولا يستهدف الأطفال دون 13 عامًا.</p>
+
+  <h2>9. الاحتفاظ بالبيانات وحذفها</h2>
+  <ul>
+    <li>تبقى بياناتك على هاتفك إلى أن تحذفها أنت أو تحذف التطبيق. حذف التطبيق (إلغاء التثبيت) يزيل قاعدة بياناته المحلية من الهاتف، ما لم تكن مفعّلًا نسخ احتياطي النظام.</li>
+    <li>الحسابات المحلية (صاحب البرنامج / البائع) تُحذف من داخل «الحسابات والقفل».</li>
+    <li>بيانات Google Drive يمكنك حذفها من إعدادات Google Drive ← إدارة التطبيقات، أو بفصل الحساب من التطبيق.</li>
+    <li>النسخ التي حفظتها في التنزيلات أو أرسلتها لنفسك تبقى في مكانها وتحذفها أنت يدويًا.</li>
+    <li>نحن لا نحتفظ بأي نسخة من بياناتك التجارية على أي خادم، لذلك لا يوجد ما نحذفه عندنا.</li>
+  </ul>
+
+  <h2>10. الأمان</h2>
+  <p>نساعدك على حماية بياناتك عبر قفل التطبيق (رمز سري أو بصمة)، وحساب بائع بصلاحيات محدودة، ونسخ احتياطية متعددة. لكن أمان الهاتف والشبكة المحلية وحساب Google مسؤوليتك: احمِ جهازك برمز قفل، واحفظ نسخك الاحتياطية، ولا تشارك رمز QR للربط مع الغرباء. المزامنة المحلية تعمل عبر اتصال HTTP داخل شبكتك الخاصة لتوافقها مع أجهزة الراوتر المحلية؛ لذلك يُنصح باستعمال شبكة Wi‑Fi منزلية/محل موثوقة.</p>
+
+  <h2>11. تغييرات على هذه السياسة</h2>
+  <p>قد نحدّث هذه السياسة عند إضافة ميزات جديدة؛ يُنشر تاريخ آخر تحديث في أعلى الصفحة. استمرارك في استعمال التطبيق بعد التحديث يعني موافقتك على النسخة الجديدة.</p>
+
+  <h2>12. التواصل</h2>
+  <p>المبرمج والمسؤول عن التطبيق: <b>نوي علاء الدين</b> — البريد: <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a> — الهاتف/واتساب: <a href="tel:+213669036914" dir="ltr">+213 669 03 69 14</a>.</p>
+
+  <!-- ═════════ English ═════════ -->
+  <section class="en" id="en">
+    <h1>Privacy Policy — SMART OBJECT (Android)</h1>
+    <p class="date">Last updated: 26 December 2026</p>
+
+    <div class="box">
+      <p><b>In short:</b> your business data (products, customers, invoices, payments, expenses…) is stored <b>only on your phone</b>. We operate no servers, do not collect your data, do not sell it and show no ads. Phone-to-phone sync happens inside your local network, and Google Drive is optional and goes directly between your phone and your own Google account.</p>
+    </div>
+
+    <h2>1. Data stored by the app</h2>
+    <p>The app stores the data you enter or create (products and photos, customers and suppliers with their contact details and optionally their location, invoices, orders, returns, payments and debts, expenses and receipt photos, business settings, local account names and PIN codes) in a local SQLite database <b>on your device</b>. This data is not automatically transmitted to the developer or to any third party.</p>
+
+    <h2>2. Local Wi‑Fi sync (host phone & follower phone)</h2>
+    <ul>
+      <li>Sync connects your phone to one or more other phones on the <b>same local Wi‑Fi network</b> through a shared router, without the Internet.</li>
+      <li>The host phone runs a local server on port <code>47800</code> inside your private network only; the follower connects after pairing via a <b>QR code</b> or a 6-digit code.</li>
+      <li>Data never passes through our servers or the Internet; it is exchanged directly between your devices. Use a password-protected Wi‑Fi network and do not share pairing codes with untrusted people.</li>
+      <li>Each copy keeps its own local database, works offline, and merges changes automatically when the connection returns.</li>
+    </ul>
+
+    <h2>3. Google Drive (optional)</h2>
+    <p>If you choose to connect a Google account (More → Sync &amp; Backup), the app uses only the <code>drive.appdata</code> scope: a hidden, app-specific folder in your own Google Drive, used to back up your data and sync it between your phones signed in to the same account.</p>
+    <ul>
+      <li>The app cannot see, read or modify any other file in your Drive.</li>
+      <li>Data travels directly between your phone and your Google account and never passes through our servers.</li>
+      <li>It is not used for advertising and is not sold or shared with any third party.</li>
+      <li>You can disconnect at any time in More → Sync &amp; Backup, and remove the app's data from Google Drive settings (Manage apps).</li>
+    </ul>
+    <p>SMART OBJECT's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>4. Phone permissions</h2>
+    <ul>
+      <li><b>Camera:</b> to scan barcodes and QR codes, and to take product/receipt photos at your request.</li>
+      <li><b>Location:</b> only when you tap “Save my current location” on a customer card or open a customer's route. No background location tracking and no transmission to any third party.</li>
+      <li><b>Photos &amp; files:</b> to pick product photos/logo, and to save or export backups and Excel files through the system file picker.</li>
+      <li><b>Biometrics:</b> for the app lock only; handled on-device; we never receive any fingerprint data.</li>
+      <li><b>Network &amp; Wi‑Fi state:</b> for local network discovery/sync and for Google Drive or update checks.</li>
+      <li>The app does not use the microphone, contacts, SMS or background location.</li>
+    </ul>
+
+    <h2>5. Backups and sharing</h2>
+    <ul>
+      <li><b>On-device backups:</b> the app keeps the last 7 daily automatic backups inside its private storage for restoration.</li>
+      <li><b>Downloads folder:</b> tapping “Save to Downloads” writes a full backup into the <code>SMART OBJECT</code> folder inside Downloads, fully under your control.</li>
+      <li><b>Sharing:</b> when you share a backup, invoice or account statement (WhatsApp, email, Drive…), the app opens the Android share sheet so that you choose the receiving app; we receive nothing.</li>
+    </ul>
+
+    <h2>6. Activation, support and communications</h2>
+    <p>The app displays a “device number” derived from your phone identifier; you send it yourself to the developer via WhatsApp or email when requesting activation or renewal. Nothing is sent automatically. Trial and license status are stored on the device. When you contact us, we keep the messages and contact details you share (e.g. your phone number) only to answer your request and manage your license.</p>
+
+    <h2>7. Update checks and external links</h2>
+    <p>On launch the app fetches <code>version.json</code> from our website to check for a newer release (a plain request that contains none of your business data). If an update exists, the app opens the download link in your browser. The app may also open external links on your request only (WhatsApp, phone dialer, Google Maps, our website, the user guide).</p>
+
+    <h2>8. Ads, analytics and children</h2>
+    <p>The app contains no ads, no tracking or analytics tools, and never sells or shares data. It is a business app not directed to children under 13.</p>
+
+    <h2>9. Data retention and deletion</h2>
+    <ul>
+      <li>Your data stays on your phone until you delete it or uninstall the app. Uninstalling removes the local database, unless Android backup is enabled on your device.</li>
+      <li>Local accounts (owner/cashier) can be deleted inside Accounts &amp; Lock.</li>
+      <li>Google Drive app data can be deleted from Google Drive settings → Manage apps, or by disconnecting the account in the app.</li>
+      <li>Backups you saved to Downloads or sent to yourself remain where you put them and are deleted by you manually.</li>
+      <li>We keep no copy of your business data on any server, so there is nothing for us to delete.</li>
+    </ul>
+
+    <h2>10. Security</h2>
+    <p>We help you protect your data with an app lock (PIN or biometrics), a restricted cashier account and multiple backups. However, the security of your phone, local network and Google account is your responsibility: lock your device, keep backups, and never share the pairing QR code with strangers. Local sync uses plain HTTP inside your own local network for compatibility with local routers; use a trusted home/shop Wi‑Fi network.</p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>We may update this policy when new features are added; the “last updated” date at the top will reflect the change. Continued use of the app after an update means you accept the revised policy.</p>
+
+    <h2>12. Contact</h2>
+    <p>Developer: <b>Noui Alaa Eddine</b> — email: <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a> — phone/WhatsApp: <a href="tel:+213669036914">+213 669 03 69 14</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><b style="color:#fff;">SMART OBJECT</b> — محلك في جيبك. © 2026</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#faq">الأسئلة</a>
+      <a href="SmartObject-Guide.pdf" target="_blank">دليل الاستعمال</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
