@@ -1,49 +1,374 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SMART OBJECT — إدارة البيع والشراء والديون من الهاتف</title>
-<meta name="description" content="SMART OBJECT: تطبيق Android للموزعين: البيع بالصور، الجملة والتجزئة، الديون، الفواتير والطباعة الحرارية، ويعمل دون إنترنت.">
-<link rel="stylesheet" href="style.css"></head>
-<body><main>
-<div class="lang"><a href="privacy.html">سياسة الخصوصية</a> · <a href="#fr">Français</a></div>
-<div class="logo">📦</div>
-<h1>SMART OBJECT</h1>
-<p class="muted">إدارة البيع والشراء والديون من الهاتف، للموزعين والمحلات.</p>
-<div class="card">
-<ul>
-<li>البيع بالصور، بالكرتون والقطعة، بسعر الجملة أو التجزئة.</li>
-<li>الديون بتاريخ الاستحقاق، الدفعات، كشف الحساب، والتذكير عبر واتساب.</li>
-<li>الشراء من الموردين، المخزون، الصلاحية، المصاريف والتقارير.</li>
-<li>فواتير PDF وطباعة حرارية بكل المقاسات.</li>
-<li>يعمل دون إنترنت؛ مزامنة اختيارية مع Google Drive بين هواتفك.</li>
-<li>العربية والفرنسية والإنجليزية.</li>
-</ul>
-</div>
-<div class="card" style="text-align:center">
-<a class="btn" id="dl" href="SmartObject.apk" download>⬇️ تحميل التطبيق (Android)</a>
-<p style="margin:10px 0"><a class="btn" id="dlpc" href="SmartObject-Setup.exe" download style="background:#3B82F6;color:#fff">💻 برنامج الحاسوب (Windows)</a></p>
-<p><a href="SmartObject-Guide.pdf">📘 دليل الاستعمال (PDF)</a></p>
-<p class="muted" id="ver">آخر نسخة</p>
-<p class="muted" style="font-size:14px">بعد التحميل: اضغط الملف ← إذا طُلب الإذن: الإعدادات ← السماح من هذا المصدر ← تثبيت.<br>
-التحديثات تُثبَّت فوق النسخة القديمة، وتبقى بياناتك وتفعيلك.<br>برنامج الحاسوب: شغّل الملف، وإذا ظهر «Windows protected your PC» اضغط More info ← Run anyway.</p>
-</div>
-<script>
-fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{
-  document.getElementById('ver').textContent='الهاتف '+v.version+' ('+v.sizeMB+' MB)'+(v.desktopVersionCode?' · الحاسوب '+v.desktopVersion+' ('+v.desktopSizeMB+' MB)':'')+' · '+v.date+(v.notes?' · '+v.notes:'');
-  if(!v.desktopVersionCode) document.getElementById('dlpc').parentNode.style.display='none';
-}).catch(()=>{});
-</script>
-<h2>التفعيل والدعم</h2>
-<div class="card">
-<p>المبرمج: <b>نوي علاء الدين</b></p>
-<p>الهاتف وواتساب: <a href="https://wa.me/213669036914" dir="ltr">0669036914</a></p>
-<p>البريد: <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a></p>
-</div>
-<section id="fr" dir="ltr">
-<h2>SMART OBJECT (Français)</h2>
-<p><a href="SmartObject.apk" download>⬇️ Télécharger l'application (Android)</a></p>
-<p>Application Android de gestion des ventes, achats et dettes pour distributeurs et commerces : vente avec photos (carton ou pièce, gros ou détail), crédit avec échéances, factures PDF et impression thermique, fonctionnement hors ligne et synchronisation facultative via Google Drive.</p>
-<p>Contact : Noui Alaa Eddine — 0669036914 — nouialaaeldin@gmail.com</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMART OBJECT — محلك في جيبك | تحميل التطبيق (Android)</title>
+<meta name="description" content="SMART OBJECT: تطبيق أندرويد لإدارة البيع والشراء والديون والمخزون والتقارير. بِع بالصور، زامن هاتفين عبر Wi‑Fi بلا إنترنت، واعرف ربحك الحقيقي. تحميل مباشر APK — الإصدار 1.0.34.">
+<meta name="theme-color" content="#001430">
+<link rel="canonical" href="https://nouibassel.github.io/smart-object-site/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:site_name" content="SMART OBJECT">
+<meta property="og:title" content="SMART OBJECT — هاتفان… ونفس الدفاتر.">
+<meta property="og:description" content="بِع بالصور، تابع الديون والمخزون، واعرف ربحك — ومزامنة فورية بين هاتفين عبر Wi‑Fi المحلي بلا إنترنت وبلا حاسوب. تحميل مباشر APK.">
+<meta property="og:url" content="https://nouibassel.github.io/smart-object-site/">
+<meta property="og:image" content="https://nouibassel.github.io/smart-object-site/og-cover.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SMART OBJECT — محلك في جيبك.">
+<meta name="twitter:description" content="تطبيق أندرويد لإدارة البيع والشراء والديون والمخزون — يعمل دون إنترنت، ومزامنة هاتفين عبر Wi‑Fi. تحميل مباشر APK.">
+<meta name="twitter:image" content="https://nouibassel.github.io/smart-object-site/og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2319B8A5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' text-anchor='middle' fill='%23001430'%3ESO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a15 15 0 0 1 19 0M5.6 12.5a10.4 10.4 0 0 1 12.8 0M8.8 16a5.5 5.5 0 0 1 6.4 0"/><circle cx="12" cy="19.3" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.7-3.6M4.5 3.5v4h4M4 13a8 8 0 0 0 14.7 3.6M19.5 20.5v-4h-4"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h2.6l2.2 11.2h11.1l2.1-8H6.1"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.5"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4-2 1.4z"/><path d="M9 8h6M9 11.5h6M9 15h3.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.6 3.5 7v10L12 21.4 20.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v9.9"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5 5.5 4h13L20 9.5M4.8 9.5v10A1.5 1.5 0 0 0 6.3 21h11.4a1.5 1.5 0 0 0 1.5-1.5v-10"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.1"/><path d="M3 20.2c0-3.2 2.7-5.8 6-5.8s6 2.6 6 5.8"/><circle cx="17.2" cy="9.2" r="2.4"/><path d="M16.5 14.6c2.7.4 4.7 2.7 4.8 5.4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M2.5 20h19"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 10a4.25 4.25 0 0 1 .5 8.5z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.2 2.9 7.7 7 9.5 4.1-1.8 7-5.3 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3.5 5.7a2 2 0 0 1 3-2.2z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1.2-1.2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.6 2.8 19.6h18.4z"/><path d="M12 9.6v4.4M12 17.1h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M9 8.6c.3 3 2.4 5.1 5.4 5.4l.9-1.4 1.6.9-.5 1.3c-.5.7-1.8.8-3.5.3-2.3-.7-4.3-2.7-5-5-.5-1.7-.3-3 .4-3.4l1.3-.5.9 1.6z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M4 19.5h16"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8M7 17H4.5v-6A2.5 2.5 0 0 1 7 8.5h10a2.5 2.5 0 0 1 2.5 2.5v6H17"/><rect x="7" y="14" width="10" height="6.5" rx="1"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="3.5" height="14" rx="1.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.4V12l3 1.8"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></symbol>
+</defs></svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="SMART OBJECT">
+      <span class="mk">SO</span>
+      <span><b>SMART OBJECT</b><small>نظام نقاط بيع ذكي</small></span>
+    </a>
+    <nav>
+      <a href="#new" class="hide-xs">الجديد</a>
+      <a href="#features" class="hide-s">الميزات</a>
+      <a href="#install">التثبيت</a>
+      <a href="#faq" class="hide-m">أسئلة</a>
+      <a href="SmartObject-Guide.pdf" target="_blank" class="hide-m">الدليل</a>
+      <a href="privacy.html" class="hide-s">الخصوصية</a>
+      <a href="#download" class="nav-cta">تحميل</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kick"><i></i>الإصدار 1.0.34 · أندرويد 7.0 فأحدث</span>
+      <h1>محلك في <span>جيبك.</span></h1>
+      <p class="lead">البيع والشراء والديون والمخزون والتقارير… مع مزامنة فورية بين هاتفين عبر Wi‑Fi المحلي — <b>بلا إنترنت وبلا حاسوب.</b></p>
+      <div class="chips">
+        <span>بيع بالصور</span><span>هاتف مضيف + تابع</span><span>ربط بـ QR</span><span>ديون منضبطة</span><span>نسخ احتياطي</span><span>يعمل دون إنترنت</span>
+      </div>
+      <div class="cta-row" id="download">
+        <a class="btn primary dl-link" href="https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk" download>
+          <svg class="ic" style="width:19px;height:19px;"><use href="#i-download"/></svg> تحميل التطبيق (APK)
+        </a>
+        <a class="btn outline" href="SmartObject-Guide.pdf" target="_blank">
+          <svg class="ic" style="width:18px;height:18px;"><use href="#i-receipt"/></svg> دليل الاستعمال PDF
+        </a>
+      </div>
+      <p class="meta" id="ver">آخر إصدار: 1.0.34 · الحجم ≈ 85 MB · أندرويد 7.0 فأحدث</p>
+      <div class="trust"><span>يعمل دون إنترنت</span><span>بلا حاسوب</span><span>بياناتك على هاتفك</span><span>تجربة مجانية 7 أيام</span></div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="phone" aria-hidden="true">
+        <div class="scr">
+          <div class="p-head"><b style="font-size:13px;">SMART OBJECT</b><small>الرئيسية</small></div>
+          <div class="greet"><small>مساء الخير، أحمد 👋</small><b>سوبرماركت النور</b></div>
+          <div class="psync">
+            <div class="l"><svg class="ic"><use href="#i-wifi"/></svg></div>
+            <div class="t">
+              <b><i></i><span>المزامنة عبر Wi‑Fi</span><em>· متصل</em></b>
+              <span>آخر مزامنة: قبل 12 ث · 0 بانتظار الإرسال</span>
+            </div>
+            <div class="go"><svg class="ic"><use href="#i-sync"/></svg>مزامنة الآن</div>
+          </div>
+          <div class="phero"><small>مبيعات اليوم</small><b>48.500,00 د.ج</b><span><i style="font-style:normal">12 فاتورة</i><i style="font-style:normal">الربح الصافي: 9.240,00 د.ج</i></span></div>
+          <div class="pseg"><span class="on">اليوم</span><span>الأسبوع</span><span>الشهر</span></div>
+          <div class="pqa">
+            <div><i><svg class="ic"><use href="#i-cart"/></svg></i><span>بيع</span></div>
+            <div><i><svg class="ic"><use href="#i-bag"/></svg></i><span>شراء</span></div>
+            <div><i><svg class="ic"><use href="#i-cash"/></svg></i><span>تحصيل</span></div>
+            <div><i><svg class="ic"><use href="#i-receipt"/></svg></i><span>طلبية</span></div>
+            <div><i><svg class="ic"><use href="#i-wallet"/></svg></i><span>مصروف</span></div>
+          </div>
+          <div class="prow">
+            <div class="pcard"><i style="background:rgba(52,211,153,.15);color:#34D399;"><svg class="ic"><use href="#i-wallet"/></svg></i><small>نقدًا في الفواتير</small><b>31.200,00 د.ج</b></div>
+            <div class="pcard"><i style="background:rgba(251,191,36,.15);color:#FBBF24;"><svg class="ic"><use href="#i-people"/></svg></i><small>ديون عند الزبائن</small><b>126.400,00 د.ج</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="qr-card">
+        <img src="qr-download.svg" alt="رمز QR لصفحة تحميل SMART OBJECT" width="92" height="92">
+        <div><b>امسح الرمز بهاتفك</b><span>يفتح صفحة التحميل مباشرة — اضغط «تحميل التطبيق» ثم ثبّت الملف.</span></div>
+      </div>
+    </div>
+  </div>
 </section>
-<footer>© SMART OBJECT · <a href="privacy.html">سياسة الخصوصية / Privacy policy</a></footer>
-</main></body></html>
+
+<!-- ═════════ NEW IN 1.0.34 ═════════ -->
+<section class="block alt" id="new">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">جديد في الإصدار 1.0.34</span>
+      <h2>مزامنة بلا إنترنت… وبيع <span>أسرع</span></h2>
+      <p>ثلاث إضافات كبيرة تجعل SMART OBJECT أسهل وأسرع في المحل وعلى الطريق.</p>
+    </div>
+    <div class="new-grid">
+      <div class="new-card">
+        <span class="num">01</span>
+        <div class="icbox"><svg class="ic"><use href="#i-wifi"/></svg></div>
+        <h3>شريط المزامنة في الرئيسية</h3>
+        <p>شريط صغير ثابت يعرض حالة الاتصال وآخر مزامنة وعدد التغييرات المنتظرة، مع زر «مزامنة الآن». يتلوّن حسب الحالة: متصل، جارٍ، غير متصل، غير مربوط، أو هذا الهاتف مضيف — فلا تحتاج لفتح أي شاشة.</p>
+      </div>
+      <div class="new-card">
+        <span class="num">02</span>
+        <div class="icbox"><svg class="ic"><use href="#i-cart"/></svg></div>
+        <h3>شاشة بيع أوسع وأسرع</h3>
+        <p>أزرار التعليق والإرجاع والمعلقة انتقلت إلى شريط العنوان، والزبون مع «جملة / تجزئة» في صف واحد، وشبكة المنتجات بعمودين وصور أكبر. زر «السلعة المرتجعة» أصبح أصفر واضحًا في الأعلى.</p>
+      </div>
+      <div class="new-card">
+        <span class="num">03</span>
+        <div class="icbox"><svg class="ic"><use href="#i-phone"/></svg></div>
+        <h3>الهاتف المضيف: هاتفان بنفس البيانات</h3>
+        <p>هاتفك الأول يستضيف قاعدة البيانات، وهاتف ثانٍ (أو أكثر) يمسح رمز QR من الكاميرا ويتزامن معك فوريًا عبر نفس راوتر Wi‑Fi — دون إنترنت ودون حاسوب، ومع عمل محلي كامل عند الانقطاع.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FEATURES ═════════ -->
+<section class="block" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>كل ما يحتاجه <span>محلك</span> في تطبيق واحد</h2>
+      <p>من أول منتج إلى آخر فاتورة: بيع، شراء، ديون، مخزون، فواتير وتقارير — بواجهة عربية كاملة تعمل بلا إنترنت.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-cart"/></svg></div>
+        <h3>بِع بالصور وبسرعة</h3>
+        <p><b>لمسة = كرتون</b> و<b>ضغطة طويلة = قطعة</b>، بحث بالاسم أو الباركود، مسح مستمر بالكاميرا، وإن كان الباركود غير معروف يقترح إنشاء المنتج فورًا.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-wallet"/></svg></div>
+        <h3>جملة وتجزئة وأسعار خاصة</h3>
+        <p>سعران لكل منتج، ومستوى سعر لكل زبون. غيّر السعر في الفاتورة فيُحفظ <b>سعرًا خاصًا</b> له في المرات القادمة، مع عروض «اشترِ 10 واحصل على 1» أو تخفيض % وتحذير عند البيع تحت سعر الشراء.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-people"/></svg></div>
+        <h3>الديون تحت السيطرة</h3>
+        <p>رصيد كل زبون ومورده، سقف الدين، مهلة الدفع، الدفعات تُخصم من <b>أقدم فاتورة</b>، كشف حساب للطباعة أو PDF، وتذكير واتساب جاهز للمتأخرات بضغطة واحدة.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-cube"/></svg></div>
+        <h3>المخزون يحسب نفسه</h3>
+        <p>المخزون يُحسب من الحركات (بيع، شراء، مرتجع، جرد، تالف)، دعم الكرتون والقطعة، تنبيه النواقص على الرئيسية، ومتابعة الصلاحية 30/60/90 يومًا — مع قيمة المخزون لصاحب المحل.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-chart"/></svg></div>
+        <h3>اعرف ربحك الحقيقي</h3>
+        <p>تقارير الأرباح والخسائر (اليوم / أسبوع / شهر / سنة): المبيعات، المرتجعات، الربح الإجمالي، المصاريف، ثم <b>الربح الصافي</b> — مع النقدية والأكثر مبيعًا والمصاريف بالصور.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-print"/></svg></div>
+        <h3>فواتير تليق بمحلك</h3>
+        <p>طباعة حرارية 58/80 مم أو A5/A4، PDF وملخص واتساب، بشعارك وأرقامك الجبائية (RC، NIF، NIS، AI). طلبيات (بون كوموند)، مرتجعات، وتعديل أو إلغاء الفواتير مع بقاء الأثر.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-wifi"/></svg></div>
+        <h3>هاتفان بنفس البيانات <em>جديد</em></h3>
+        <p>هاتف مضيف + هاتف تابع (أو عدة هواتف) عبر نفس راوتر Wi‑Fi: ربط سريع بمسح <b>QR</b> أو رمز من 6 أرقام، مزامنة خلال ثوانٍ، وعمل كامل دون إنترنت مع دمج تلقائي عند العودة.</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-store"/></svg></div>
+        <h3>عرض المنتجات للمورد</h3>
+        <p>اعرض كتالوج منتجاتك بصور عالية الجودة وملء الشاشة، مع تصفية بالأصناف، خيار «الصور فقط»، وإظهار أو إخفاء الأسعار (سعر الشراء لا يظهر أبدًا).</p>
+      </div>
+      <div class="feat">
+        <div class="fi"><svg class="ic"><use href="#i-shield"/></svg></div>
+        <h3>بياناتك محفوظة وآمنة</h3>
+        <p>نسخ تلقائية لآخر 7 أيام داخل الهاتف، حفظ نسخة في التنزيلات، مزامنة تلقائية مع Google Drive، قفل بالرمز السري أو البصمة، وحساب بائع بصلاحيات محدودة — بثلاث لغات ومظهر داكن/فاتح.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ INSTALL ═════════ -->
+<section class="block alt" id="install">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">خطوات بسيطة</span>
+      <h2>تثبيت التطبيق في <span>دقيقة</span></h2>
+      <p>ملف واحد، بلا حساب وبلا متجر. هذه كل الخطوات.</p>
+    </div>
+    <div class="install">
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div><b>حمّل ملف التطبيق</b><p>اضغط زر <b>«تحميل التطبيق (APK)»</b> بالأعلى، أو امسح رمز QR بهاتفك. سينزل ملف بحجم ≈ 85 MB. إن سألك المتصفح عن نوع الملف اختر «تنزيل على أي حال».</p></div></div>
+        <div class="step"><div class="n">2</div><div><b>افتح الملف واسمح بالتثبيت</b><p>من إشعار التحميل أو مدير الملفات اضغط الملف. إذا ظهر «لأمانك، هاتفك غير مسموح له بتثبيت تطبيقات مجهولة المصدر»: <b>الإعدادات ← السماح من هذا المصدر ← رجوع ← تثبيت</b>. (مرة واحدة فقط)</p></div></div>
+        <div class="step"><div class="n">3</div><div><b>ثبّت وافتح SMART OBJECT</b><p>ستظهر شاشة الترحيب: ابدأ <b>تجربة مجانية 7 أيام</b> بكل الميزات، أو أدخل سيريال التفعيل إن كان لديك. بعدها أنشئ حساب صاحب البرنامج وأضف منتجاتك وزبائنك.</p></div></div>
+        <div class="step"><div class="n">4</div><div><b>للتحديث لاحقًا</b><p>عند صدور نسخة جديدة يظهر تنبيه في الرئيسية؛ حمّل الملف الجديد وثبّته <b>فوق النسخة القديمة</b> — يبقى التوقيع واحدًا فتُحفظ بياناتك وتفعيلك. يمكنك دائمًا أخذ نسخة احتياطية قبل التحديث.</p></div></div>
+      </div>
+      <div>
+        <div class="side-card">
+          <h3>لماذا قد يظهر تحذير Play Protect؟</h3>
+          <p>أي تطبيق لا يُحمَّل من Google Play قد يظهر له تحذير من نظام أندرويد («تطبيق غير معروف» أو «تثبيت على أي حال»). هذا إجراء روتيني من النظام وليس دليلًا على مشكلة في التطبيق: هو موقّع رقميًا ولا يطلب أذونات لا يحتاجها.</p>
+          <p><b>الأذونات المستعملة:</b> الكاميرا (الباركود و QR وصور المنتجات)، الموقع عند اختيارك فقط (لحفظ موقع الزبون)، والملفات (Excel والنسخ الاحتياطي). <a href="privacy.html">سياسة الخصوصية كاملة</a>.</p>
+          <div class="tip"><b>نصيحة:</b> التحديث دائمًا فوق الإصدار القديم بنفس المتجر — لا تحذف التطبيق قبل التحديث حتى لا تفقد البيانات. واحتفظ بنسخة احتياطية دوريًا من «المزيد ← المزامنة والنسخ الاحتياطي».</div>
+        </div>
+        <div class="side-card" style="margin-top:14px;">
+          <h3>هل تريد برنامج الحاسوب أيضًا؟</h3>
+          <p>يتوفر SMART OBJECT لـ Windows بنفس المنطق (ويصلح أن يكون «المضيف» للهواتف): <a href="SmartObject-Setup.exe" download>تحميل نسخة الحاسوب (Setup.exe)</a> — ≈ 92 MB. إذا ظهر «Windows protected your PC» اضغط More info ثم Run anyway.</p>
+        </div>
+        <div class="dl-box">
+          <a class="btn primary dl-link" href="https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk" download style="width:100%;">
+            <svg class="ic" style="width:19px;height:19px;"><use href="#i-download"/></svg> تحميل SMART OBJECT الآن
+          </a>
+          <p class="meta" style="margin:10px 0 0;">أندرويد 7.0 فأحدث · APK موقّع · الإصدار 1.0.34</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FAQ ═════════ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>أسئلة <span>شائعة</span></h2>
+      <p>كل ما تحتاج معرفته قبل التحميل وبعده.</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>هل أحتاج إنترنت لاستعمال التطبيق؟</summary>
+        <div class="a">لا. البيع والشراء والديون والمخزون والتقارير تعمل كلها <b>دون إنترنت</b>، والمزامنة بين الهاتفين تتم عبر راوتر Wi‑Fi المحلي فقط. الإنترنت يُحتاج فقط لمزامنة Google Drive الاختيارية وتنزيل تحديثات التطبيق.</div>
+      </details>
+      <details>
+        <summary>هل أحتاج حاسوبًا للمزامنة بين هاتفين؟</summary>
+        <div class="a">لا. هاتف واحد يصبح <b>«الهاتف المضيف»</b> (يشغّل الاستضافة من: المزيد ← المزامنة عبر الشبكة ← هذا الهاتف مضيف)، والهاتف الثاني يمسح رمز QR من الكاميرا ويتزامن معه فوريًا عبر نفس راوتر Wi‑Fi. أبقِ التطبيق مفتوحًا على الهاتف المضيف أثناء العمل.</div>
+      </details>
+      <details>
+        <summary>كيف أُحدّث التطبيق دون فقدان بياناتي؟</summary>
+        <div class="a">حمّل ملف APK الجديد من هذه الصفحة وثبّته <b>فوق النسخة القديمة</b> دون حذفها. جميع النسخ موقّعة بنفس المفتاح، لذلك يقبلها أندرويد كتحديث عادي وتبقى بياناتك وتفعيلك. التطبيق نفسه ينبّهك عند صدور تحديث جديد عبر بطاقة في الرئيسية.</div>
+      </details>
+      <details>
+        <summary>أين تُحفظ بياناتي؟</summary>
+        <div class="a">قاعدة البيانات كاملة داخل هاتفك ولا نملك أي خادم يجمعها. يمكنك أخذ نسخة احتياطية في مجلد التنزيلات، أو على Google Drive الخاص بك (مجلد خاص بالتطبيق)، أو إلى هاتف آخر عبر «دمج نسخة». راجع <a href="privacy.html">سياسة الخصوصية</a> للتفاصيل.</div>
+      </details>
+      <details>
+        <summary>ظهور تحذير «تطبيق غير معروف» أو Play Protect… هل هذا طبيعي؟</summary>
+        <div class="a">نعم، هذا طبيعي لأي تطبيق يُثبَّت خارج Google Play. اضغط «تثبيت على أي حال» إن ظهر. التطبيق موقّع رقميًا ولا يستعمل أذونات غير ضرورية (الكاميرا للمسح والصور، الموقع عند طلبك فقط، والملفات للنسخ الاحتياطي وExcel).</div>
+      </details>
+      <details>
+        <summary>هل يعمل على هاتفي؟</summary>
+        <div class="a">التطبيق يدعم <b>أندرويد 7.0 فأحدث</b> (الهواتف الحديثة كلها). الحجم ≈ 85 MB والواجهة عربية بالكامل مع دعم الفرنسية والإنجليزية.</div>
+      </details>
+      <details>
+        <summary>كيف أُفعّل التطبيق بعد التجربة المجانية؟</summary>
+        <div class="a">عند أول تشغيل تحصل على <b>تجربة مجانية 7 أيام</b> بكل الميزات. بعدها يبقى التطبيق يعمل وبياناتك محفوظة، وللتفعيل الكامل تواصل معنا على واتساب <a href="https://wa.me/213669036914" dir="ltr">0669036914</a> أو من داخل التطبيق: المزيد ← حول البرنامج ← حالة الاشتراك والتجربة.</div>
+      </details>
+      <details>
+        <summary>هل توجد نسخة على Google Play؟</summary>
+        <div class="a">التوزيع الحالي مباشر من هذه الصفحة (APK) لتجنّب انتظار المراجعة وقيود المتجر. هذا يعني أنك تحصل على آخر إصدار فورًا وبكل الميزات — وتحدّث من نفس الصفحة عند صدور نسخة جديدة.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CONTACT ═════════ -->
+<section class="block alt" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>الدعم والتفعيل</h2>
+      <p>أسئلة، تفعيل، أو مساعدة في الإعداد؟ نحن هنا.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="cbox">
+        <div class="ci"><svg class="ic"><use href="#i-wa"/></svg></div>
+        <b>واتساب / هاتف</b>
+        <a class="wa" href="https://wa.me/213669036914" dir="ltr">0669 03 69 14</a>
+      </div>
+      <div class="cbox">
+        <div class="ci"><svg class="ic"><use href="#i-mail"/></svg></div>
+        <b>البريد الإلكتروني</b>
+        <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a>
+      </div>
+      <div class="cbox">
+        <div class="ci"><svg class="ic"><use href="#i-receipt"/></svg></div>
+        <b>دليل الاستعمال</b>
+        <a href="SmartObject-Guide.pdf" target="_blank" style="direction:rtl;">دليل كامل ومصوّر — 23 صفحة (PDF)</a>
+      </div>
+    </div>
+    <div class="side-card mt" style="margin-top:18px; text-align:center;">
+      <p><b>تطوير ودعم:</b> نوي علاء الدين · <a href="https://wa.me/213669036914" dir="ltr">0669036914</a> · <a href="mailto:nouialaaeldin@gmail.com">nouialaaeldin@gmail.com</a></p>
+    </div>
+
+    <div class="fr" id="fr" style="margin-top:34px; background:var(--card); border:1px solid var(--line2); border-radius:20px; padding:22px 24px;">
+      <h2>SMART OBJECT (Français)</h2>
+      <p>Application Android de gestion des ventes, achats, dettes, stock et rapports pour distributeurs et commerces : vente avec photos (carton ou pièce, gros ou détail), crédit avec échéances et rappel WhatsApp, stock calculé automatiquement, factures PDF / impression thermique, et synchronisation instantanée entre deux téléphones via le Wi‑Fi local — sans Internet ni ordinateur.</p>
+      <p>Téléchargez l’APK ci-dessus, puis installez-le (autorisez l’installation depuis cette source). Mises à jour : installez la nouvelle version par-dessus l’ancienne, vos données sont conservées. Essai gratuit de 7 jours.</p>
+      <p style="margin-bottom:0;"><a class="btn primary dl-link" href="https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk" download>Télécharger SMART OBJECT (APK)</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><b style="color:#fff;">SMART OBJECT</b> — محلك في جيبك. © 2026</div>
+    <nav>
+      <a href="#features">الميزات</a>
+      <a href="#install">التثبيت</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="SmartObject-Guide.pdf" target="_blank">دليل الاستعمال</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="#download">تحميل</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var fallback = 'https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk';
+  fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v) return;
+      if (v.url && /^https:\/\//.test(v.url)) {
+        document.querySelectorAll('a.dl-link').forEach(function (a) { a.href = v.url; });
+      }
+      var el = document.getElementById('ver');
+      if (el && v.version) {
+        el.textContent = 'آخر إصدار: ' + v.version + ' · الحجم ≈ ' + (v.sizeMB || '85') + ' MB · أندرويد 7.0 فأحدث' + (v.date ? ' · ' + v.date : '');
+      }
+    })
+    .catch(function () { /* fallback link already set in HTML */ });
+})();
+</script>
+</body>
+</html>
