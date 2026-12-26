@@ -1,2 +1,12 @@
-{ "versionCode": 20, "version": "1.0.20", "url": "https://nouibassel.github.io/smart-object-site/SmartObject.apk", "sizeMB": 77, "notes": "تحسينات وإصلاحات", "date": "2026-12-01",
-  "desktopVersionCode": 9, "desktopVersion": "1.0.9", "desktopUrl": "https://nouibassel.github.io/smart-object-site/SmartObject-Setup.exe", "desktopSizeMB": 92 }
+{
+  "versionCode": 34,
+  "version": "1.0.34",
+  "url": "https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk",
+  "sizeMB": 85,
+  "notes": "شريط المزامنة عبر Wi‑Fi في الرئيسية + شاشة بيع محدثة (المرتجعة في شريط العنوان) + تحسينات",
+  "date": "2026-12-26",
+  "desktopVersionCode": 9,
+  "desktopVersion": "1.0.9",
+  "desktopUrl": "https://nouibassel.github.io/smart-object-site/SmartObject-Setup.exe",
+  "desktopSizeMB": 92
+}
