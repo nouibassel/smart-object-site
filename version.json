@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "version": "1.0.35",
+  "versionCode": 36,
+  "version": "1.0.36",
   "url": "https://github.com/nouibassel/smart-object-site/releases/latest/download/SmartObject.apk",
   "sizeMB": 85,
-  "notes": "بيع المنتجات بالميزان (كغ) + الفواتير الحية وعمال التوصيل (إرسال/استلام/إرجاع/تسوية الجولة بلوحة منفصلة)",
+  "notes": "ربط هاتف عامل التوصيل عبر Wi-Fi (الفواتير الحية فقط) + مزامنة كاملة لأجهزة المالك + تسوية الجولة تُملأ تلقائيًا + تحسينات المظهر",
   "date": "2027-01-01",
   "desktopVersionCode": 9,
   "desktopVersion": "1.0.9",
